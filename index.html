@@ -3,126 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Movie Finder · Support &amp; Privacy</title>
-<meta name="description" content="Support and privacy policy for Movie Finder, the iPhone app that shows what to watch tonight on your streaming services.">
-<style>
-  :root {
-    --bg: #16171A; --surface: #202226; --line: #2E3136;
-    --ink: #F1EEE8; --muted: #9A9DA3; --accent: #D9C6A3;
-    --serif: "New York", ui-serif, Georgia, "Times New Roman", serif;
-  }
-  @media (prefers-color-scheme: light) {
-    :root { --bg: #F7F4EE; --surface: #FFFFFF; --line: #E4DED3; --ink: #1B1C1F; --muted: #5E6168; --accent: #8A6F3F; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  main { max-width: 720px; margin: 0 auto; padding: 56px 20px 80px; }
-  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
-  .mark { width: 56px; height: 56px; border-radius: 13px; flex: none; position: relative; overflow: hidden; background: radial-gradient(circle at 38% 28%, #231C45, #0C0B1A 75%); }
-  .mark::before { content: ""; position: absolute; inset: 16%; border-radius: 50%; background: conic-gradient(from 200deg, #8B6BFF, #FF7AB8, #FFB48A, #8B6BFF); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 16%), #000 calc(100% - 16% + 1px)); mask: radial-gradient(farthest-side, transparent calc(100% - 16%), #000 calc(100% - 16% + 1px)); }
-  .mark::after { content: ""; position: absolute; left: 41%; top: 34%; border-left: 13px solid #FF8FB3; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
-  h1 { font: 600 34px/1.15 var(--serif); margin: 0; letter-spacing: -0.2px; }
-  .tag { color: var(--muted); margin: 2px 0 0; font-size: 15px; }
-  nav { display: flex; gap: 18px; margin: 28px 0 8px; font-size: 15px; }
-  nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
-  h2 { font: 600 26px/1.25 var(--serif); margin: 48px 0 6px; }
-  h3 { font: 600 19px/1.3 var(--serif); margin: 30px 0 4px; }
-  p, li { color: var(--ink); }
-  .muted { color: var(--muted); font-size: 15px; }
-  a { color: var(--accent); }
-  ul { padding-left: 20px; margin: 8px 0; }
-  li { margin: 4px 0; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
-  .card p { margin: 6px 0; }
-  .contact { display: inline-block; margin-top: 4px; padding: 10px 16px; border-radius: 12px; background: var(--accent); color: #16171A; font-weight: 600; text-decoration: none; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .4px; }
-  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
-</style>
+<title>Movie Finder · Support</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <header>
-    <div class="mark" aria-hidden="true"></div>
-    <div>
-      <h1>Movie Finder</h1>
-      <p class="tag">What to watch tonight, on the services you already pay for.</p>
-    </div>
-  </header>
-  <nav><a href="#support">Support</a><a href="#privacy">Privacy policy</a></nav>
-
-  <section id="support">
-    <h2>Support</h2>
-    <p>Questions, a bug, or an idea? Write to us and we'll get back to you.</p>
-    <p><a class="contact" href="mailto:jonte.developer@gmail.com?subject=Movie%20Finder">jonte.developer@gmail.com</a></p>
-
-    <h3>Common questions</h3>
-    <div class="card">
-      <p><strong>A title is shown on the wrong service.</strong></p>
-      <p class="muted">Where-to-watch data comes from JustWatch via TMDB and is updated daily. Services sometimes add or remove titles before the data catches up.</p>
-    </div>
-    <div class="card">
-      <p><strong>How do I change my services or country?</strong></p>
-      <p class="muted">Services: tap the service logos at the top right of Tonight or Browse. Country: Settings (the gear at the top left) › Region.</p>
-    </div>
-    <div class="card">
-      <p><strong>How do I restore Movie Finder Plus?</strong></p>
-      <p class="muted">Settings › Restore purchases, signed in with the same Apple ID you bought it with. Subscriptions are managed in iOS Settings › your name › Subscriptions.</p>
-    </div>
-    <div class="card">
-      <p><strong>Where are my lists stored?</strong></p>
-      <p class="muted">On your iPhone only. There's no account, so deleting the app also deletes your lists, watchlist and episode progress.</p>
-    </div>
-  </section>
-
-  <section id="privacy">
-    <h2>Privacy policy</h2>
-    <p class="muted">Effective 30 November 2026. Replaces the policy of 2 July 2025.</p>
-
-    <p>Movie Finder ("the app", "we") is made by an independent developer in Sweden, who is responsible for the processing described here. We keep it short and honest: the app has <strong>no account</strong> and keeps your lists on your device, but the free version is paid for by <strong>ads from Google</strong>, and purchases go through <strong>RevenueCat</strong>. Here is exactly what that means.</p>
-
-    <h3>What stays on your iPhone</h3>
-    <p>Your selected services and country, watchlist, own lists, seen titles, episode progress, followed shows, "tell me when it's on" alerts and recently viewed titles are stored only on your device. We don't receive them. They are deleted when you delete the app.</p>
-
-    <h3>Data handled by third parties</h3>
-    <table>
-      <tr><th>Service</th><th>What and why</th></tr>
-      <tr><td><strong>Google AdMob</strong><br><span class="muted">ads (free version)</span></td>
-          <td>Shows banner ads. Google may process your device's advertising identifier (IDFA, only if you allow tracking), IP address, coarse location derived from it, device information and ad interactions, to show, measure and limit ads and prevent fraud. If you don't allow tracking, or don't consent, ads are non-personalised. <a href="https://policies.google.com/privacy">Google's privacy policy</a> · <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps</a></td></tr>
-      <tr><td><strong>RevenueCat</strong><br><span class="muted">purchases</span></td>
-          <td>Handles Movie Finder Plus. Processes an anonymous app user ID, your purchase history and basic device information, to unlock Plus and restore it. It is not linked to your name or email. Payment itself is handled by Apple. <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a></td></tr>
-      <tr><td><strong>TMDB</strong> and <strong>OMDb</strong><br><span class="muted">movie data</span></td>
-          <td>The app requests titles, posters, ratings and where-to-watch data (from JustWatch, via TMDB). These requests include what you search for or open, your selected country and, like any internet request, your IP address. No identifier of you is sent. <a href="https://www.themoviedb.org/privacy-policy">TMDB privacy</a></td></tr>
-      <tr><td><strong>YouTube</strong><br><span class="muted">trailers</span></td>
-          <td>Trailers play in an embedded YouTube player, which Google operates under its own privacy policy.</td></tr>
-    </table>
-    <p>We don't use analytics, we don't sell data, and we don't receive any personal data ourselves.</p>
-
-    <h3>Your choices</h3>
-    <ul>
-      <li><strong>Tracking:</strong> the app asks before tracking (Apple's App Tracking Transparency). Change it any time in iOS Settings › Privacy &amp; Security › Tracking.</li>
-      <li><strong>Ad consent (EU/EEA/UK):</strong> you choose in Google's consent form when you finish setting up the app. Change it in the app under Settings › Ad privacy choices.</li>
-      <li><strong>No ads:</strong> Movie Finder Plus removes all ads.</li>
-      <li><strong>Notifications:</strong> only if you turn on an alert. They are created on your device; you can turn them off in iOS Settings › Notifications.</li>
-    </ul>
-
-    <h3>Legal basis and your rights</h3>
-    <p>Personalised ads rely on your consent, which you can withdraw at any time as above. Purchases are processed to fulfil what you bought. If you are in the EU/EEA or UK you have the right to access, correct, delete or object to processing of your personal data, and to complain to your data protection authority (in Sweden: IMY, <a href="https://www.imy.se">imy.se</a>). Because we don't hold personal data ourselves, requests about ads or purchases are best directed to Google or RevenueCat; we're happy to help, just email us.</p>
-
-    <h3>Children</h3>
-    <p>The app is not directed at children under 13 and we don't knowingly collect data from them.</p>
-
-    <h3>Changes</h3>
-    <p>If this policy changes we'll update this page and the date above.</p>
-
-    <h3>Contact</h3>
-    <p><a href="mailto:jonte.developer@gmail.com?subject=Movie%20Finder%20privacy">jonte.developer@gmail.com</a></p>
-  </section>
-
-  <footer>
-    Movie and TV data from <a href="https://www.themoviedb.org">TMDB</a>; this product uses the TMDB API but is not endorsed or certified by TMDB. Where-to-watch data by JustWatch.
-  </footer>
+<nav class="lang" aria-label="Language">
+  <a href="index.html" aria-current="true">English</a>
+  <a href="sv.html" hreflang="sv">Svenska</a>
+</nav>
+<h1>Support</h1>
+<p class="lead">Movie Finder: what to watch tonight, on the services you already pay for.</p>
+<div class="card">
+  <p>Questions, problems or ideas? Email us.</p>
+  <p class="mail"><a href="mailto:jonte.developer@gmail.com">jonte.developer@gmail.com</a></p>
+</div>
+<p><strong>Bought Plus but still see ads?</strong> In the app, go to Settings → Restore purchases, using the same Apple ID.</p>
+<p><strong>Change services or country?</strong> Services: tap the logos at the top right of Tonight or Browse. Country: Settings → Region.</p>
+<p><strong>A title is on the wrong service?</strong> Where-to-watch data comes from JustWatch via TMDB and can lag a day behind the services.</p>
+<footer><a href="index.html">Support</a> · <a href="privacy.html">Privacy policy</a>
+<p class="credit">Movie and TV data from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. Where-to-watch data by JustWatch.</p></footer>
 </main>
 </body>
 </html>
